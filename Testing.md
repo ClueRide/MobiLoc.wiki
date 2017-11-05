@@ -15,6 +15,9 @@ _Currently capturing notes for working with getting Jasmine tests going._
   * Under the `providers`, list out the classes injected into the class under test.
 
 # Debugging
+## Overall
 * https://medium.com/@leetheguy/the-best-way-to-debug-an-ionic-app-on-a-device-79833bef5d1d
+## From Browser using Chrome Developer Tools
+* `ng.probe($0).componentInstance`
 
 
