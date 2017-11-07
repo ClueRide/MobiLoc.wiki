@@ -18,6 +18,6 @@ _Currently capturing notes for working with getting Jasmine tests going._
 ## Overall
 * https://medium.com/@leetheguy/the-best-way-to-debug-an-ionic-app-on-a-device-79833bef5d1d
 ## From Browser using Chrome Developer Tools
-* `ng.probe($0).componentInstance`
+* `ng.probe($0).componentInstance` as mentioned here: https://juristr.com/blog/2016/02/debugging-angular2-console/
 
 
